@@ -1,2 +1,2 @@
-# nama-stay-growing
-Independent AI transformation consulting case study evaluating operational efficiency, intelligent automation, and business value creation in the boutique wellness industry.
+# lets-stay-growing
+Independent AI transformation consulting case study identifying and prioritizing AI implementation opportunities in the fitness and wellness industry through evidence-based business analysis, financial impact modeling, and strategic implementation planning.
