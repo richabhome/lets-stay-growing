@@ -62,25 +62,25 @@ These projections are based on illustrative assumptions and are not realized fin
 ## Project Deliverables
 
 ### 01 — Engagement Scoping
-- [Project Charter](01_Project_Charter.pdf)
-- [Issue Tree](02_Issue_Tree.pdf)
-- [Hypothesis Tracker](03_Hypothesis_Tracker.xlsx)
+- [Project Charter](Project_Charter.pdf)
+- [Issue Tree](Issue_Tree.pdf)
+- [Hypothesis Tracker](Hypothesis_Tracker.xlsx)
 
 ### 02 — Research and Data
-- [Business Profile](01_Business_Profile.pdf)
-- [Industry Research](02_Industry_Research.pdf)
-- [Current State Assessment](03_Current_State_Assessment.pdf)
-- [Data Dictionary](04_Data_Dictionary.xlsx)
-- [Research and Source Log](05_Research_and_Source_Log.xlsx)
+- [Business Profile](Business_Profile.pdf)
+- [Industry Research](Industry_Research.pdf)
+- [Current State Assessment](Current_State_Assessment.pdf)
+- [Data Dictionary](Data_Dictionary.xlsx)
+- [Research and Source Log](Research_and_Source_Log.xlsx)
 
 ### 03 — Business Analysis
 - [Data Analysis and Supporting Calculations](Sports_Services_Working_Data.xlsx)
 
 ### 04 — AI Opportunity Assessment
-- [AI Opportunity Assessment and Prioritization](01_AI_Opportunity_Assessment.xlsx)
+- [AI Opportunity Assessment and Prioritization](AI_Opportunity_Assessment.xlsx)
 
 ### 05 — Financial Business Case
-- [AI Investment Business Case](01_AI_Investment_Business_Case.xlsx)
+- [AI Investment Business Case](AI_Investment_Business_Case.xlsx)
 
 ### 06 — Executive Presentation
 - [AI Transformation Strategy](Lotus%20Wellness%20-%20AI%20Transformation%20Strategy.pdf)
